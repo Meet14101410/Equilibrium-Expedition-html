@@ -1,0 +1,7 @@
+let pos = 85;
+
+function move(x){
+  pos += x;
+  const ball = document.getElementById("ball");
+  ball.style.left = pos + "px";
+}
