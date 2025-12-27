@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Equilibrium Expedition</title>
+  <style>
+    body{font-family:Arial;text-align:center;background:#0b1c2d;color:#fff}
+    #box{width:200px;height:40px;background:#4caf50;margin:40px auto;border-radius:8px}
+    #ball{width:30px;height:30px;background:#ffeb3b;border-radius:50%;position:relative;top:5px;left:85px}
+    button{padding:10px 20px;border:0;border-radius:6px;margin:10px}
+  </style>
+</head>
+<body>
+  <h1>Equilibrium Expedition</h1>
+  <p>Keep the system balanced! Click to shift the weight.</p>
+
+  <div id="box">
+    <div id="ball"></div>
+  </div>
+
+  <button onclick="move(-10)">Left</button>
+  <button onclick="move(10)">Right</button>
+
+  <script>
+    let pos = 85;
+    function move(x){
+      pos += x;
+      document.getElementById("ball").style.left = pos + "px";
+    }
+  </script>
+</body>
+</html>
